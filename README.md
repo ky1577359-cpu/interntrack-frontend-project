@@ -2,6 +2,8 @@
 
 ### A Responsive Internship Management Frontend Prototype
 
+🔗 Live Interactive Prototype: https://ky1577359-cpu.github.io/interntrack-frontend-project/
+
 A student-focused internship management interface designed to organize internship applications, track daily progress, manage activity logs, and simplify mentor reviews.
 
 ![HTML5](https://img.shields.io/badge/HTML5-Frontend-orange?logo=html5&logoColor=white)
@@ -63,14 +65,14 @@ The interface is designed to adapt to:
 
 ## 📸 Screenshots
 
-Project screenshots will be added here to demonstrate the interface and responsive layouts.
+Explore all 8 interactive screens directly via the Live Prototype or view captures inside the screenshots/ folder.
 
 <!-- Add screenshots here after uploading them to the screenshots folder. -->
 
 ## ▶️ How to Run the Project
 
 1. Download or clone this repository.
-2. Locate `prototype.html`.
+2. Locate `index.html`.
 3. Open the file in a modern web browser.
 4. Explore the different screens and interactive features.
 
